@@ -38,6 +38,7 @@ Vera Laundry Management System merupakan aplikasi desktop yang mendigitalisasi a
 4. Sesuaikan konfigurasi URL, username, dan password database pada file src/LAUNDRY/KoneksiDB.java jika diperlukan.
 5. Buka terminal pada folder /release dan jalankan perintah:
    java -jar VeraLaundry.jar
-6. Masuk ke aplikasi menggunakan akun yang terdaftar pada tabel tb_users yaitu:	-username= vera
-																				-password=12345
+6. Masuk ke aplikasi menggunakan akun yang terdaftar pada tabel tb_users yaitu:
+-username= vera
+-password=12345
 ---
