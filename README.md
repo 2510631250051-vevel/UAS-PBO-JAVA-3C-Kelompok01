@@ -1,10 +1,8 @@
-🧺 Vera Laundry Management System
+## Vera Laundry Management System
 
 Aplikasi desktop manajemen operasional dan kasir laundry berbasis Java Swing dan MySQL (JDBC) yang dirancang dengan pendekatan antarmuka modern serta menerapkan empat pilar utama Pemrograman Berorientasi Objek (PBO) dan pola desain DAO (Data Access Object).
 
----
-
-👥 Identitas Kelompok
+## Identitas Kelompok
 
 Kelas		:3C
 Kelompok	:Kelompok 01
