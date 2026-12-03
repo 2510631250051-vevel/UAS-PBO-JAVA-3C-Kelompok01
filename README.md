@@ -30,13 +30,13 @@ Vera Laundry Management System merupakan aplikasi desktop yang mendigitalisasi a
 
 
 ## 🔎 Langkah-Langkah Menjalankan Program 📌
+
 1. Jalankan layanan MySQL melalui XAMPP Control Panel atau MySQL Server.
-2. Buat database baru dengan nama laundryvera melalui phpMyAdmin atau klien MySQL.
-3. Impor file skrip SQL yang tersedia di folder /database ke dalam database laundryvera.
-4. Sesuaikan konfigurasi URL, username, dan password database pada file src/LAUNDRY/KoneksiDB.java jika diperlukan.
-5. Buka terminal pada folder /release dan jalankan perintah:
-   java -jar VeraLaundry.jar
-6. Masuk ke aplikasi menggunakan akun yang terdaftar pada tabel tb_users yaitu:
--username= vera
--password=12345
----
+2. Buat database baru dengan nama `laundryvera` melalui phpMyAdmin atau klien MySQL.
+3. Impor file skrip SQL (`laundryvera.sql`) yang tersedia di folder `/database` ke dalam database `laundryvera`.
+4. Sesuaikan konfigurasi URL, username, dan password database pada file `src/LAUNDRY/KoneksiDB.java` jika diperlukan.
+5. Buka terminal pada folder `/release` dan jalankan perintah:
+   `java -jar UAS_PBO.jar`
+6. Masuk ke aplikasi menggunakan akun yang terdaftar pada tabel `tb_users`, yaitu:
+   - Username: `vera`
+   - Password: `12345`
